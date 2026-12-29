@@ -8,6 +8,9 @@
   --paper: #f7f8f5;
   --line: #dce4e2;
   --white: #fff;
+  --fluid: #087e83;
+  --nuclear: #dc8f32;
+  --other: #8293a5;
 }
 
 * { box-sizing: border-box; }
@@ -81,6 +84,22 @@ h3 { margin-bottom: 12px; font-size: clamp(1.35rem, 3vw, 1.8rem); }
 .project-meta h4 { margin-bottom: 5px; font-size: .65rem; }
 .project-meta p { margin-bottom: 0; color: var(--muted); font-size: .85rem; }
 .project-note { margin: 20px 0 0; color: #78878f; font-size: .78rem; font-style: italic; }
+.credit-breakdown { border-top: 1px solid var(--line); }
+.credit-layout { display: grid; grid-template-columns: minmax(260px, 1fr) 1fr; align-items: center; gap: 64px; max-width: 780px; margin: 0 auto; }
+.credit-chart { margin: 0; text-align: center; }
+.credit-chart svg { display: block; width: min(100%, 320px); height: auto; margin: 0 auto 15px; }
+.credit-chart path { stroke: var(--paper); stroke-width: 3; stroke-linejoin: round; }
+.fluid-slice, .fluid-swatch { fill: var(--fluid); background: var(--fluid); }
+.nuclear-slice, .nuclear-swatch { fill: var(--nuclear); background: var(--nuclear); }
+.other-slice, .other-swatch { fill: var(--other); background: var(--other); }
+.credit-chart figcaption, .credit-note { color: var(--muted); font-size: .8rem; }
+.credit-legend { display: grid; gap: 20px; margin: 0; padding: 0; list-style: none; }
+.credit-legend li { display: grid; grid-template-columns: 13px 1fr; column-gap: 12px; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.legend-swatch { width: 12px; height: 12px; border-radius: 2px; grid-row: span 2; }
+.legend-name { font-weight: 600; }
+.credit-legend strong { color: var(--muted); font-size: .84rem; font-weight: 500; }
+.credit-legend strong span { margin-left: 8px; color: var(--ink); font-family: 'DM Mono', monospace; }
+.credit-note { max-width: 780px; margin: 24px auto 0; }
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
 .about h2 { font-size: clamp(1.9rem, 3.5vw, 2.6rem); }
 .about-copy { color: var(--muted); }
@@ -109,6 +128,8 @@ h3 { margin-bottom: 12px; font-size: clamp(1.35rem, 3vw, 1.8rem); }
   .section-intro { margin-top: 18px; }
   .project-card { grid-template-columns: 32px 1fr; gap: 10px; }
   .project-meta { grid-template-columns: 1fr; gap: 14px; }
+  .credit-layout { grid-template-columns: 1fr; gap: 28px; }
+  .credit-chart svg { width: min(100%, 280px); }
   .about-copy { margin-top: 24px; }
   .site-footer { flex-direction: column; gap: 4px; }
 }
